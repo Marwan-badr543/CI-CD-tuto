@@ -22,11 +22,11 @@ describe('GET /', () => {
     });
   });
 
-  it('returns 200 and Hello World', async () => {
+  it('returns 200 and Hello youtube', async () => {
     const res = await fetch(`${baseUrl}/`);
     const body = await res.text();
 
     assert.equal(res.status, 200);
-    assert.equal(body, '<h1>Hello World</h1>');
+    assert.equal(body, '<h1>Hello youtube</h1>');
   });
 });
